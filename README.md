@@ -2,7 +2,7 @@
 
 A tiny Christmas prank: a beautifully wrapped gift that turns out to be... a bomb.
 
-Open `https://aemikim5.github.io/ChristmasGIFT/` in any browser. No build, no server, no dependencies — one file, offline-ready.
+Open [ChristmasGIFT](https://aemikim5.github.io/ChristmasGIFT/) in any browser. No build, no server, no dependencies — one file, offline-ready.
 
 ## What happens
 
